@@ -8,6 +8,6 @@ Step Three: Flip the board and insert the three pots, 7 jacks and three LEDs. In
 Step Four: Flip the board and install the pin headers and NANO onto the board and solder them.
 
 Step Five: Solder the 2x5 Pin header onto the board.<br>
-![](https://github.com/OpenSourceModular/325BCE/blob/main/Bottom.png)
+![](https://github.com/OpenSourceModular/325BCE/blob/main/Both.png)
 
 
